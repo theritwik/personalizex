@@ -1,5 +1,7 @@
 # PersonalizeX – Product Recommendation System
 
+**Live demo:** https://personalizex-ritwik.streamlit.app
+
 PersonalizeX is a small recommendation system that suggests products to a user based on what they and other users have interacted with. It uses collaborative filtering with cosine similarity, and there's a little Streamlit app to click around in.
 
 I built it mainly to understand how the "recommended for you" sections on shopping sites actually work, instead of importing a library and trusting whatever it returns. The dataset is small and made up on purpose, so I could read the whole thing and check the recommendations by hand.
